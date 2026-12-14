@@ -255,10 +255,17 @@ export default function LabPage({ lab }) {
         <div style={{ width: '100%', height: 300, marginTop: '1.25rem' }}>
           <ResponsiveContainer width="100%" height="100%">
             <LineChart data={lab.benchmark.data} margin={{ top: 10, right: 20, left: 10, bottom: 10 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
-              <XAxis dataKey="n" stroke="#475569" fontSize={12} />
-              <YAxis stroke="#475569" fontSize={12} unit=" ms" />
-              <Tooltip />
+              <CartesianGrid strokeDasharray="3 3" stroke="#233252" />
+              <XAxis dataKey="n" stroke="#94a3b8" fontSize={12} />
+              <YAxis stroke="#94a3b8" fontSize={12} unit=" ms" />
+              <Tooltip
+                contentStyle={{
+                  backgroundColor: '#0e1525',
+                  borderColor: '#233252',
+                  color: '#e8eefc',
+                  borderRadius: '8px',
+                }}
+              />
               <Legend />
               {lab.benchmark.series.map((s) => (
                 <Line
