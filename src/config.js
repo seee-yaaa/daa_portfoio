@@ -1,10 +1,10 @@
 export const PORTFOLIO_CONFIG = {
-  studentPageTitle: '620_Prathamesh Patil',
-  studentName: 'Prathamesh Patil',
-  rollNo: '620',
-  usn: '01FE25BCS343',
+  studentPageTitle: '653_Siya Shekhawat',
+  studentName: 'Siya Shekhawat',
+  rollNo: '653',
+  usn: '01FE25BCS413',
   course: 'Design and Analysis of Algorithms / Algorithms Lab',
   semester: 'Semester III',
   submissionType: 'Self-Learning Portfolio (Theory & Lab)',
-  sourceCodeRepoUrl: 'https://github.com/prathameshpatil207/daa_portfoio',
+  sourceCodeRepoUrl: 'https://github.com/seee-yaaa/daa_portfoio',
 };
