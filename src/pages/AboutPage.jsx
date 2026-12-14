@@ -1,5 +1,6 @@
 import { User, Cpu, Compass, HeartHandshake, Sparkles } from 'lucide-react';
 import PageBanner from '../components/PageBanner';
+import { PORTFOLIO_CONFIG } from '../config';
 
 const SKILL_GROUPS = [
   { label: 'Programming Languages', items: ['C++', 'JavaScript'] },
@@ -28,8 +29,8 @@ export default function AboutPage() {
   return (
     <article>
       <PageBanner
-        title="Prathamesh Patil"
-        subtitle="USN: 01FE25BCS343 · Roll No: 620 · Computer Science Engineering"
+        title={PORTFOLIO_CONFIG.studentName}
+        subtitle={`USN: ${PORTFOLIO_CONFIG.usn} · Roll No: ${PORTFOLIO_CONFIG.rollNo} · Computer Science Engineering`}
       />
 
       <div className="content-container">

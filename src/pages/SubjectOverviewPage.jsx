@@ -154,7 +154,7 @@ export default function SubjectOverviewPage() {
                   padding: '1.05rem 1.15rem',
                 }}
               >
-                <h3 style={{ margin: '0 0 0.6rem', fontSize: '0.98rem', color: 'var(--teal-deepest)' }}>
+                <h3 style={{ margin: '0 0 0.6rem', fontSize: '0.98rem', color: 'var(--text-primary)' }}>
                   {mod.title}
                 </h3>
                 <ul style={{ margin: 0, paddingLeft: '1.2rem', fontSize: '0.86rem', color: 'var(--text-secondary)' }}>
